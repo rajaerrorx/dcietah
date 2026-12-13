@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#070b18">
+<title>Digital Computer Institute | Skills for Tomorrow</title>
+<meta name="description" content="Explore computer education and skill training at Digital Computer Institute, Etah and Agra, Uttar Pradesh. Enquire about courses and admissions.">
+<meta property="og:title" content="Digital Computer Institute">
+<meta property="og:description" content="Learn practical digital skills. Build your future.">
+<style>
+:root{--bg:#070b18;--bg2:#0d1530;--card:rgba(19,30,57,.78);--line:rgba(181,207,255,.15);--txt:#f4f7ff;--muted:#a6b2cc;--cyan:#6ee7f9;--blue:#648bff;--violet:#a48bff;--green:#35d69a;--r:24px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 85% 0%,#25336a66,transparent 34%),radial-gradient(ellipse at 4% 36%,#07566a33,transparent 28%),var(--bg);color:var(--txt);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:hidden}a{color:inherit;text-decoration:none}button,input,select,textarea{font:inherit}.container{width:min(1160px,calc(100% - 40px));margin:auto}
+header{position:sticky;top:0;z-index:50;background:#070b18d9;backdrop-filter:blur(20px);border-bottom:1px solid var(--line)}.nav{height:78px;display:flex;align-items:center;justify-content:space-between}.brand{display:flex;gap:12px;align-items:center;font-weight:900;letter-spacing:.3px}.brand small{display:block;font-size:9px;letter-spacing:2.5px;color:var(--muted);margin-top:3px}.brandmark{width:44px;height:44px;border-radius:15px;background:linear-gradient(135deg,var(--cyan),var(--violet));display:grid;place-items:center;color:#06101d;font-weight:1000;box-shadow:0 8px 30px #6ee7f933}.navlinks{display:flex;gap:27px;color:#c5d0e7;font-size:13px;font-weight:650}.navlinks a:hover{color:var(--cyan)}.btn{border:0;border-radius:14px;padding:13px 19px;display:inline-flex;align-items:center;justify-content:center;gap:9px;font-weight:850;cursor:pointer;transition:.25s}.btn:hover{transform:translateY(-3px);filter:brightness(1.08)}.primary{color:#06101b;background:linear-gradient(110deg,var(--cyan),#b6a5ff);box-shadow:0 12px 35px #6ee7f926}.ghost{background:#ffffff0a;border:1px solid var(--line);color:var(--txt)}.navcta{padding:11px 15px;font-size:13px}.menu{display:none;background:none;border:1px solid var(--line);color:white;border-radius:11px;padding:9px 12px}
+.hero{min-height:650px;padding:90px 0 70px;display:grid;grid-template-columns:1.08fr .92fr;align-items:center;gap:40px}.pill{display:inline-flex;gap:9px;align-items:center;border:1px solid #6ee7f94a;background:#6ee7f90d;color:var(--cyan);padding:9px 14px;border-radius:100px;font-size:11px;letter-spacing:1.6px;font-weight:900;text-transform:uppercase}.dot{width:7px;height:7px;border-radius:50%;background:var(--green);box-shadow:0 0 12px var(--green)}h1{font-size:clamp(46px,6.3vw,78px);line-height:.99;letter-spacing:-4px;margin:24px 0 20px}h1 em{font-style:normal;background:linear-gradient(90deg,var(--cyan),#b6a5ff 75%);background-clip:text;color:transparent}.lead{max-width:570px;color:var(--muted);font-size:17px;line-height:1.8}.heroactions{display:flex;gap:13px;flex-wrap:wrap;margin-top:29px}.trustline{margin-top:24px;color:#8493b2;font-size:12px;line-height:1.7}
+.scene{height:470px;position:relative;display:grid;place-items:center;perspective:1100px}.core{width:275px;height:275px;border-radius:50%;position:absolute;background:radial-gradient(circle at 30% 25%,#d4ffff,#6c8dff 28%,#4541a3 58%,#151b43 76%);box-shadow:0 0 80px #637cff66,inset -25px -25px 45px #101735;animation:levitate 7s ease-in-out infinite}.orbit{position:absolute;width:420px;height:160px;border:1px solid #83a4ff8a;border-radius:50%;transform:rotate(-28deg);box-shadow:0 0 30px #738aff22}.orbit.o2{width:390px;height:210px;transform:rotate(54deg);border-color:#6ee7f96b}.orbit.o3{width:470px;height:270px;transform:rotate(86deg);border-color:#a48bff55}.chip{position:absolute;padding:16px 19px;border:1px solid #ffffff26;border-radius:18px;background:linear-gradient(145deg,#203052e8,#10192fe8);backdrop-filter:blur(16px);box-shadow:0 22px 50px #0008;animation:levitate 5s ease-in-out infinite}.chip b{display:block;font-size:13px}.chip small{color:var(--muted);font-size:11px}.chip.c1{top:42px;left:0}.chip.c2{right:-5px;bottom:65px;animation-delay:-2s}.chip.c3{right:5px;top:35px;animation-delay:-1s}
+@keyframes levitate{0%,100%{translate:0 0;rotate:0deg}50%{translate:0 -14px;rotate:2deg}}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:35px;max-width:520px}.stat{padding:15px 17px;border:1px solid var(--line);border-radius:16px;background:#ffffff06}.stat strong{display:block;font-size:19px}.stat span{color:var(--muted);font-size:11px}
+section{padding:82px 0}.sectionhead{text-align:center;max-width:690px;margin:0 auto 42px}.eyebrow{font-size:11px;letter-spacing:2px;color:var(--cyan);font-weight:900;text-transform:uppercase}.sectionhead h2,.aboutcopy h2{font-size:clamp(32px,4vw,47px);letter-spacing:-1.8px;margin:12px 0}.sectionhead p,.sub{color:var(--muted);line-height:1.8}
+.coursebar{display:flex;justify-content:center;gap:9px;flex-wrap:wrap;margin:-12px 0 25px}.filter{border:1px solid var(--line);background:#ffffff08;color:#dbe5f8;padding:9px 14px;border-radius:100px;font-size:12px;cursor:pointer}.filter.active{background:#6ee7f91b;color:var(--cyan);border-color:#6ee7f966}.coursegrid{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.course{padding:24px;border-radius:22px;border:1px solid var(--line);background:linear-gradient(145deg,#182644d9,#10182ddd);transition:.25s;position:relative;overflow:hidden}.course:hover{transform:translateY(-7px);border-color:#6ee7f966;box-shadow:0 24px 55px #0005}.courseicon{width:51px;height:51px;border-radius:16px;display:grid;place-items:center;font-size:24px;background:linear-gradient(135deg,#6ee7f92b,#a48bff30)}.course h3{margin:19px 0 8px;font-size:18px}.course p{color:var(--muted);font-size:13px;line-height:1.7;min-height:44px}.course button{border:0;background:none;color:var(--cyan);font-weight:800;padding:8px 0;cursor:pointer}.disclaimer{font-size:11px;color:#8795b1;text-align:center;margin-top:20px}
+.aboutgrid{display:grid;grid-template-columns:1fr 1fr;gap:45px;align-items:center}.artpanel{min-height:370px;border:1px solid var(--line);border-radius:28px;background:radial-gradient(circle at 50% 40%,#314d8a,#111a36 65%);display:grid;place-items:center;position:relative;overflow:hidden}.artpanel:before,.artpanel:after{content:"";position:absolute;border:1px solid #8aa9ff77;border-radius:50%;width:260px;height:260px;box-shadow:0 0 80px #6e8cff2b}.artpanel:after{width:350px;height:350px;border-color:#6ee7f955}.monitor{z-index:1;width:65%;height:190px;border:1px solid #ffffff55;border-radius:18px;background:linear-gradient(140deg,#294b72,#111a36);box-shadow:0 30px 65px #0008;display:grid;place-items:center;font-size:58px}.aboutcopy p{color:var(--muted);line-height:1.85}.checks{display:grid;gap:12px;margin-top:23px}.checks span:before{content:"✓";color:var(--cyan);font-weight:900;margin-right:11px}
+.locations{display:grid;grid-template-columns:repeat(2,1fr);gap:17px}.location{border:1px solid var(--line);background:var(--card);padding:25px;border-radius:22px}.location .pin{font-size:23px}.location h3{margin:12px 0 6px}.location p{color:var(--muted);line-height:1.7;font-size:14px;margin:0}.location a{display:inline-block;margin-top:14px;color:var(--cyan);font-weight:750;font-size:13px}
+.contactgrid{display:grid;grid-template-columns:.78fr 1.22fr;gap:20px;align-items:start}.contactstack{display:grid;gap:13px}.contactitem{display:flex;gap:14px;padding:19px;border:1px solid var(--line);border-radius:19px;background:var(--card)}.contacticon{width:43px;height:43px;flex:none;border-radius:14px;background:#6ee7f91a;display:grid;place-items:center;font-size:20px}.contactitem b{font-size:14px}.contactitem p{color:var(--muted);font-size:13px;line-height:1.65;margin:5px 0 0}.formcard{padding:27px;border:1px solid var(--line);border-radius:24px;background:linear-gradient(145deg,#192747e8,#0e172b)}.formcard h3{font-size:25px;margin:0 0 7px}.formcard>p{color:var(--muted);font-size:13px;margin:0 0 22px}.formgrid{display:grid;grid-template-columns:1fr 1fr;gap:14px}.field.full{grid-column:1/-1}label{display:block;font-size:11px;color:#c7d3e9;font-weight:800;margin-bottom:7px}input,select,textarea{width:100%;border:1px solid #ffffff20;border-radius:12px;background:#080f20;color:white;padding:13px 14px;outline:none}input:focus,select:focus,textarea:focus{border-color:var(--cyan)}textarea{min-height:105px;resize:vertical}.formactions{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}.whatsapp{background:#20bd70;color:#06160e}.emailbtn{background:#ffffff0b;border:1px solid var(--line);color:white}.smallprint{font-size:10px;color:#8492ad;line-height:1.65;margin-top:15px}
+.faqs{max-width:800px;margin:auto;display:grid;gap:11px}.faq{border:1px solid var(--line);background:#ffffff06;border-radius:16px;padding:0 18px}.faq summary{cursor:pointer;padding:17px 0;font-weight:750;list-style:none}.faq summary:after{content:"＋";float:right;color:var(--cyan)}.faq[open] summary:after{content:"−"}.faq p{color:var(--muted);font-size:13px;line-height:1.75;margin:0 0 18px}
+footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-size:12px}.foot{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}.floatwa{position:fixed;right:20px;bottom:20px;z-index:40;width:58px;height:58px;border-radius:50%;background:#20bd70;color:#03170d;display:grid;place-items:center;font-size:25px;box-shadow:0 12px 35px #20bd7055}
+.modal{position:fixed;inset:0;z-index:100;background:#020611c9;display:none;place-items:center;padding:20px}.modal.show{display:grid}.modalbox{width:min(500px,100%);background:#111c35;border:1px solid var(--line);border-radius:22px;padding:26px;box-shadow:0 30px 80px #0009}.modalbox h3{margin:0 0 10px}.modalbox p{color:var(--muted);line-height:1.7;font-size:14px}.close{float:right;background:#ffffff12;border:0;color:white;border-radius:10px;padding:7px 11px;cursor:pointer}
+@media(max-width:850px){.navlinks{display:none}.menu{display:block}.navlinks.open{display:flex;position:absolute;top:77px;left:0;right:0;background:#0a1124;padding:20px;flex-direction:column;border-bottom:1px solid var(--line)}.hero{grid-template-columns:1fr;padding-top:65px;gap:15px}.scene{height:350px}.coursegrid{grid-template-columns:repeat(2,1fr)}.aboutgrid,.contactgrid{grid-template-columns:1fr}}
+@media(max-width:540px){.container{width:calc(100% - 28px)}.nav{height:69px}.brand{font-size:13px}.navcta{font-size:11px;padding:10px}.hero{padding:53px 0 35px;min-height:0}h1{font-size:48px;letter-spacing:-2.5px}.lead{font-size:15px}.scene{height:300px}.core{width:205px;height:205px}.orbit{width:300px;height:120px}.orbit.o2{width:285px;height:150px}.orbit.o3{width:325px;height:180px}.chip{padding:11px 13px}.chip b{font-size:11px}.chip small{font-size:9px}.chip.c1{top:20px}.chip.c2{bottom:27px}.stats{gap:7px}.stat{padding:12px}.stat strong{font-size:16px}.stat span{font-size:9px}section{padding:58px 0}.coursegrid{gap:10px}.course{padding:16px}.course h3{font-size:15px}.course p{font-size:11px}.courseicon{width:42px;height:42px}.locations{grid-template-columns:1fr}.formgrid{grid-template-columns:1fr}.field.full{grid-column:auto}.formcard{padding:19px}.formactions .btn{width:100%}}
+
+/* Immersive 3D learning journey */
+.journey{position:relative;min-height:190vh;padding:0!important;background:linear-gradient(180deg,#080e20,#0b1530 48%,#080e20);overflow:clip}
+.journey-sticky{height:100vh;min-height:650px;position:sticky;top:78px;display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:30px}
+.journey-copy{position:relative;z-index:4;max-width:520px}.journey-copy h2{font-size:clamp(34px,4.8vw,58px);line-height:1.04;letter-spacing:-2px;margin:14px 0}.journey-copy p{color:var(--muted);line-height:1.8}.journey-tag{display:inline-flex;border:1px solid #6ee7f94d;color:var(--cyan);background:#6ee7f910;padding:8px 13px;border-radius:99px;font-size:11px;font-weight:900;letter-spacing:1.5px}
+.journey-world{height:100%;position:relative;perspective:1200px;transform-style:preserve-3d;display:grid;place-items:center;overflow:hidden}
+.world-grid{position:absolute;width:120%;height:65%;bottom:-10%;transform:rotateX(68deg);background-image:linear-gradient(#7b9cff20 1px,transparent 1px),linear-gradient(90deg,#7b9cff20 1px,transparent 1px);background-size:42px 42px;mask-image:linear-gradient(transparent,#000 30%,transparent)}
+.world-ring{position:absolute;width:390px;height:390px;border:1px solid #7deaff44;border-radius:50%;transform:rotateX(72deg) rotateZ(-22deg);box-shadow:0 0 50px #5d83ff22,inset 0 0 45px #5d83ff18}
+.student3d{position:absolute;width:190px;height:360px;top:5%;left:50%;transform:translateX(-50%);transform-style:preserve-3d;filter:drop-shadow(0 30px 30px #0009);will-change:top,transform}
+.student3d .head{position:absolute;top:15px;left:69px;width:58px;height:68px;border-radius:46% 46% 42% 42%;background:linear-gradient(110deg,#f4c7a0,#b97957 65%,#754b3c);box-shadow:inset -9px -4px 0 #6b403333;z-index:3}
+.student3d .hair{position:absolute;top:8px;left:68px;width:61px;height:31px;border-radius:50% 50% 24% 18%;background:linear-gradient(120deg,#20263b,#080d18);z-index:4;transform:rotate(-4deg)}
+.student3d .neck{position:absolute;top:73px;left:88px;width:22px;height:27px;background:linear-gradient(90deg,#9a5e46,#e0a47d);z-index:2}
+.student3d .body3d{position:absolute;top:89px;left:38px;width:122px;height:143px;border-radius:35px 35px 18px 18px;background:linear-gradient(105deg,#1b2d56,#4775b9 48%,#14213f);box-shadow:inset -15px -5px 0 #09162d88,7px 8px 0 #0b1428;z-index:2}
+.student3d .arm{position:absolute;top:106px;width:27px;height:119px;border-radius:22px;background:linear-gradient(90deg,#19315c,#547dc0);z-index:1}
+.student3d .arm.left{left:23px;transform:rotate(12deg)}.student3d .arm.right{right:21px;transform:rotate(-17deg)}
+.student3d .hand{position:absolute;top:211px;width:22px;height:32px;border-radius:12px;background:linear-gradient(90deg,#a5684f,#e1a17b);z-index:3}.student3d .hand.left{left:24px}.student3d .hand.right{right:18px}
+.student3d .leg{position:absolute;top:216px;width:43px;height:116px;border-radius:12px 12px 16px 16px;background:linear-gradient(90deg,#101a31,#2a3e64);z-index:1}.student3d .leg.left{left:53px;transform:rotate(2deg)}.student3d .leg.right{left:101px;transform:rotate(-3deg)}
+.student3d .shoe{position:absolute;top:320px;width:55px;height:23px;border-radius:16px 22px 8px 8px;background:linear-gradient(120deg,#e5f7ff,#667b9e);z-index:2}.student3d .shoe.left{left:40px}.student3d .shoe.right{left:100px}
+.laptop3d{position:absolute;z-index:5;top:52%;left:52%;width:220px;height:145px;transform-style:preserve-3d;transform:translate(-50%,-50%) rotateX(17deg) rotateY(-24deg);animation:laptopFloat 5s ease-in-out infinite;filter:drop-shadow(0 28px 24px #0009)}
+.laptop-screen{position:absolute;left:26px;top:0;width:168px;height:112px;border:7px solid #9eabc4;border-bottom-width:10px;border-radius:11px 11px 5px 5px;background:radial-gradient(circle at 70% 30%,#304e8d,#0a132a 70%);transform:rotateX(-5deg);box-shadow:inset 0 0 30px #6ee7f922}
+.laptop-screen:before{content:"DCI";position:absolute;inset:0;display:grid;place-items:center;font-weight:1000;font-size:34px;letter-spacing:5px;color:#8af1ff;text-shadow:0 0 22px #6ee7f9}
+.laptop-base{position:absolute;top:109px;left:0;width:220px;height:18px;background:linear-gradient(#dbe7f6,#657895 50%,#27354e);clip-path:polygon(12% 0,88% 0,100% 100%,0 100%);border-radius:3px 3px 13px 13px}
+.float-object{position:absolute;z-index:3;padding:13px 16px;border:1px solid #a9c4ff38;border-radius:17px;background:linear-gradient(145deg,#1b2c4fe8,#0c1428ed);box-shadow:0 20px 40px #0007;backdrop-filter:blur(12px);color:#dceaff;font-size:12px;font-weight:850;transform-style:preserve-3d}
+.float-object span{display:block;font-size:24px;margin-bottom:4px}.obj-code{top:17%;right:5%;transform:rotateY(-18deg) rotateZ(5deg)}.obj-tally{bottom:19%;left:4%;transform:rotateY(16deg) rotateZ(-6deg)}.obj-certificate{top:20%;left:2%;transform:rotateY(18deg) rotateZ(-5deg)}
+.journey-progress{position:absolute;bottom:26px;left:50%;transform:translateX(-50%);color:#8fa2c6;font-size:11px;letter-spacing:2px;white-space:nowrap}.journey-progress:after{content:"";display:block;width:2px;height:35px;margin:10px auto 0;background:linear-gradient(var(--cyan),transparent)}
+@keyframes laptopFloat{0%,100%{margin-top:0}50%{margin-top:-17px}}
+@media(max-width:800px){.journey{min-height:165vh}.journey-sticky{top:66px;height:calc(100vh - 66px);min-height:620px;grid-template-columns:1fr;grid-template-rows:auto 1fr;gap:0;padding:35px 0 0}.journey-copy{max-width:100%;text-align:center}.journey-copy p{font-size:13px}.journey-world{min-height:370px}.student3d{transform:translateX(-50%) scale(.82);transform-origin:top center}.world-ring{width:290px;height:290px}.laptop3d{transform:translate(-50%,-50%) scale(.78) rotateX(17deg) rotateY(-24deg)}.obj-code{right:0;top:8%}.obj-tally{left:0;bottom:8%}.obj-certificate{left:0;top:22%}.journey-progress{bottom:8px}}
+@media(prefers-reduced-motion:reduce){.laptop3d{animation:none}html{scroll-behavior:auto}}
+
+</style>
+</head>
+<body>
+<header><div class="container nav">
+<a class="brand" href="#home"><span class="brandmark">DCI</span><span>DIGITAL COMPUTER<small>INSTITUTE · ETAH & AGRA</small></span></a>
+<nav class="navlinks" id="navlinks"><a href="#courses">Courses</a><a href="#about">About</a><a href="#centres">Centres</a><a href="#contact">Contact</a></nav>
+<div style="display:flex;gap:9px;align-items:center"><a class="btn primary navcta" href="#contact">Enquire Now ↗</a><button class="menu" onclick="document.getElementById('navlinks').classList.toggle('open')" aria-label="Open menu">☰</button></div>
+</div></header>
+<main id="home">
+<div class="container hero">
+<div><div class="pill"><span class="dot"></span> DIGITAL LEARNING · UTTAR PRADESH</div>
+<h1>Learn today.<br><em>Lead tomorrow.</em></h1>
+<p class="lead">Build practical computer skills and take confident steps towards your future with Digital Computer Institute. Explore learning options and connect with our team for course and admission guidance.</p>
+<div class="heroactions"><a class="btn primary" href="#contact">Start an enquiry <b>↗</b></a><a class="btn ghost" href="#courses">Explore courses ↓</a></div>
+<div class="stats"><div class="stat"><strong>Practical</strong><span>Skill-focused learning</span></div><div class="stat"><strong>Guidance</strong><span>Course enquiry support</span></div><div class="stat"><strong>2 Centres</strong><span>Etah & Agra</span></div></div>
+<p class="trustline">Ask the institute directly for current course availability, fees, batches and certification details.</p></div>
+<div class="scene" aria-label="Abstract 3D technology illustration"><div class="core"></div><div class="orbit"></div><div class="orbit o2"></div><div class="orbit o3"></div><div class="chip c1"><b>⌘ Digital Skills</b><small>Build your foundation</small></div><div class="chip c2"><b>▣ Tally & Accounting</b><small>Ask about current batches</small></div><div class="chip c3"><b>✦ Learn by doing</b><small>Skills for real life</small></div></div>
+</div>
+
+<section class="journey" id="3d-learning">
+ <div class="container journey-sticky">
+  <div class="journey-copy">
+   <span class="journey-tag">✦ THE DCI 3D LEARNING EXPERIENCE</span>
+   <h2>Skills that move you <em style="font-style:normal;color:var(--cyan)">forward.</em></h2>
+   <p>Scroll kijiye aur dekhiye ek student ka learning journey — computer basics se practical digital skills tak. 3D-style student, floating laptop aur learning objects ke saath.</p>
+   <a class="btn primary" href="#courses">Explore courses ↘</a>
+  </div>
+  <div class="journey-world" id="journeyWorld" aria-label="3D style student and laptop illustration">
+   <div class="world-grid"></div><div class="world-ring"></div>
+   <div class="float-object obj-code"><span>⌨️</span>COMPUTER SKILLS</div>
+   <div class="float-object obj-certificate"><span>🎓</span>LEARN & GROW</div>
+   <div class="float-object obj-tally"><span>📊</span>TALLY & EXCEL</div>
+   <div class="student3d" id="student3d" aria-hidden="true">
+    <div class="hair"></div><div class="head"></div><div class="neck"></div><div class="body3d"></div>
+    <div class="arm left"></div><div class="arm right"></div><div class="hand left"></div><div class="hand right"></div>
+    <div class="leg left"></div><div class="leg right"></div><div class="shoe left"></div><div class="shoe right"></div>
+   </div>
+   <div class="laptop3d" id="laptop3d" aria-hidden="true"><div class="laptop-screen"></div><div class="laptop-base"></div></div>
+  </div>
+  <div class="journey-progress">SCROLL TO EXPLORE</div>
+ </div>
+</section>
+
+<section id="courses"><div class="container"><div class="sectionhead"><div class="eyebrow">Explore learning</div><h2>Find the skill you want to build</h2><p>Browse learning areas and contact the institute to confirm current courses, syllabus, duration and fees.</p></div>
+<div class="coursebar"><button class="filter active" data-filter="all">All areas</button><button class="filter" data-filter="office">Office tools</button><button class="filter" data-filter="accounts">Accounting</button><button class="filter" data-filter="digital">Digital skills</button><button class="filter" data-filter="other">Other skills</button></div>
+<div class="coursegrid" id="coursegrid">
+<article class="course" data-cat="digital"><div class="courseicon">🖥️</div><h3>Computer Fundamentals</h3><p>Build confidence with everyday computer use and essential digital concepts.</p><button onclick="courseInfo('Computer Fundamentals')">Course enquiry →</button></article>
+<article class="course" data-cat="accounts"><div class="courseicon">📊</div><h3>Tally & Accounting</h3><p>Ask about accounting software, billing and practical bookkeeping training.</p><button onclick="courseInfo('Tally & Accounting')">Course enquiry →</button></article>
+<article class="course" data-cat="office"><div class="courseicon">📄</div><h3>MS Office</h3><p>Develop document, spreadsheet and presentation skills for everyday work.</p><button onclick="courseInfo('MS Office')">Course enquiry →</button></article>
+<article class="course" data-cat="office"><div class="courseicon">📈</div><h3>Advanced Excel</h3><p>Ask about spreadsheet formulas, data handling and productivity topics.</p><button onclick="courseInfo('Advanced Excel')">Course enquiry →</button></article>
+<article class="course" data-cat="digital"><div class="courseicon">🌐</div><h3>Internet & Digital Skills</h3><p>Learn useful online tools, safe browsing and practical digital tasks.</p><button onclick="courseInfo('Internet & Digital Skills')">Course enquiry →</button></article>
+<article class="course" data-cat="other"><div class="courseicon">⌨️</div><h3>Typing & Other Courses</h3><p>Contact the institute to ask about typing, diplomas and other programmes.</p><button onclick="courseInfo('Typing / Other courses')">Course enquiry →</button></article>
+</div><p class="disclaimer">Course names above are enquiry categories, not a confirmed live course catalogue. Publish only programmes currently offered by DCI.</p></div></section>
+<section id="about"><div class="container aboutgrid"><div class="artpanel"><div class="monitor">💻</div></div><div class="aboutcopy"><div class="eyebrow">About the institute</div><h2>Learn with purpose. Grow with confidence.</h2><p>Digital Computer Institute (DCI) is presented here as a computer education and skill-training institute serving learners in Etah and Agra. Speak with the team to understand the available programmes, teaching approach, class schedules and admission process.</p><p>We have intentionally left owner biography, institute history, achievements and accreditation claims out until the institute supplies verified details.</p><div class="checks"><span>Course guidance and admission enquiries</span><span>Information about available learning programmes</span><span>Direct contact with the institute</span></div></div></div></section>
+<section id="centres"><div class="container"><div class="sectionhead"><div class="eyebrow">Visit or contact us</div><h2>Our learning centres</h2><p>Get in touch to confirm directions, opening hours and the centre best suited to you.</p></div><div class="locations">
+<div class="location"><div class="pin">📍</div><h3>Etah Centre</h3><p>Near GGIC School, Shanti Nagar,<br>Etah, Uttar Pradesh – 207001</p><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Near+GGIC+School+Shanti+Nagar+Etah+Uttar+Pradesh">View on Google Maps ↗</a></div>
+<div class="location"><div class="pin">📍</div><h3>Agra Centre</h3><p>Dev Nagar, Khandari,<br>Agra, Uttar Pradesh – 282002</p><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Dev+Nagar+Khandari+Agra+Uttar+Pradesh">View on Google Maps ↗</a></div>
+</div></div></section>
+<section id="contact"><div class="container"><div class="sectionhead"><div class="eyebrow">Let's connect</div><h2>Admission & course enquiry</h2><p>Fill out the form and choose WhatsApp or email. Your message will be prepared for you to review and send.</p></div>
+<div class="contactgrid"><div class="contactstack">
+<div class="contactitem"><div class="contacticon">☎️</div><div><b>Call the institute</b><p><a href="tel:+919897477725">+91 98974 77725</a><br><a href="tel:+918477823277">+91 84778 23277</a></p></div></div>
+<div class="contactitem"><div class="contacticon">✉️</div><div><b>Email</b><p><a href="mailto:dcicourses@gmail.com">dcicourses@gmail.com</a></p></div></div>
+<div class="contactitem"><div class="contacticon">💬</div><div><b>WhatsApp</b><p>Ask about courses, fees, batches and admission.</p><a style="color:var(--cyan);font-size:12px;font-weight:800" href="https://wa.me/919897477725" target="_blank" rel="noopener">Open WhatsApp ↗</a></div></div>
+</div>
+<div class="formcard"><h3>Send us an enquiry</h3><p>Fields marked * are required.</p>
+<form id="enquiryForm"><div class="formgrid">
+<div><label for="studentName">Student name *</label><input id="studentName" name="studentName" required maxlength="80" placeholder="Your full name"></div>
+<div><label for="mobile">Mobile number *</label><input id="mobile" name="mobile" required type="tel" pattern="[0-9+ ()-]{8,16}" placeholder="Your phone number"></div>
+<div><label for="email">Email address</label><input id="email" name="email" type="email" placeholder="you@example.com"></div>
+<div><label for="centre">Preferred centre</label><select id="centre"><option>Etah</option><option>Agra</option><option>Need guidance</option></select></div>
+<div class="field full"><label for="course">Course interested in</label><select id="course"><option>Need course guidance</option><option>Computer Fundamentals</option><option>Tally & Accounting</option><option>MS Office</option><option>Advanced Excel</option><option>Internet & Digital Skills</option><option>Typing / Other courses</option></select></div>
+<div class="field full"><label for="message">Message</label><textarea id="message" maxlength="1000" placeholder="Tell us what you would like to learn..."></textarea></div>
+</div><div class="formactions"><button type="button" class="btn whatsapp" onclick="sendWhatsApp()">☏ Send via WhatsApp</button><button type="button" class="btn emailbtn" onclick="sendEmail()">✉ Send via Email</button></div>
+</form><div class="smallprint">Privacy note: This static demo does not save or transmit form data to a website database. It opens WhatsApp or your email app with a pre-filled message; review and send it there. Add a secure backend and privacy policy before collecting/storing student applications.</div>
+</div></div></div></section>
+<section id="faq"><div class="container"><div class="sectionhead"><div class="eyebrow">Helpful information</div><h2>Frequently asked questions</h2><p>For exact details, contact the institute before making an admission or payment decision.</p></div><div class="faqs">
+<details class="faq"><summary>How can I know the current course fees?</summary><p>Use the enquiry form or contact the institute by phone or WhatsApp. Fees may depend on the course and batch.</p></details>
+<details class="faq"><summary>How do I confirm course duration and syllabus?</summary><p>Ask the institute for the latest written syllabus, class schedule, duration and practical training details.</p></details>
+<details class="faq"><summary>Are certificates government-recognised?</summary><p>Recognition depends on the actual awarding body and the specific programme. Ask for the awarding body's full name and verifiable affiliation documents before enrolling. This website makes no unverified recognition claim.</p></details>
+<details class="faq"><summary>How do I apply for admission?</summary><p>Send an enquiry through WhatsApp or email, then confirm the admission process and required documents directly with the institute.</p></details>
+</div></div></section>
+</main>
+<footer><div class="container foot"><span>© <span id="year"></span> Digital Computer Institute. All rights reserved.</span><span>Etah & Agra, Uttar Pradesh · Learn • Practise • Grow</span></div></footer>
+<a class="floatwa" href="https://wa.me/919897477725" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">☏</a>
+<div class="modal" id="courseModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" onclick="if(event.target===this)closeModal()"><div class="modalbox"><button class="close" onclick="closeModal()">✕</button><div class="eyebrow">Course enquiry</div><h3 id="modalTitle">Course</h3><p>Ask DCI for the latest syllabus, course duration, eligibility, fees, available batch and certificate-awarding details.</p><a class="btn primary" href="#contact" onclick="closeModal()">Go to enquiry form ↗</a></div></div>
+<script>
+document.getElementById('year').textContent=new Date().getFullYear();
+document.querySelectorAll('.filter').forEach(btn=>btn.addEventListener('click',()=>{document.querySelectorAll('.filter').forEach(b=>b.classList.remove('active'));btn.classList.add('active');const f=btn.dataset.filter;document.querySelectorAll('.course').forEach(c=>c.style.display=(f==='all'||c.dataset.cat===f)?'':'none')}));
+function courseInfo(name){document.getElementById('modalTitle').textContent=name;document.getElementById('courseModal').classList.add('show')}
+function closeModal(){document.getElementById('courseModal').classList.remove('show')}
+function messageText(){const name=document.getElementById('studentName').value.trim(),phone=document.getElementById('mobile').value.trim();if(!name||!phone){alert('Please enter your name and mobile number.');return null}if(!document.getElementById('enquiryForm').reportValidity())return null;const v=id=>document.getElementById(id).value.trim();return `Hello Digital Computer Institute,%0A%0AI would like to enquire about admission.%0AStudent: ${encodeURIComponent(name)}%0AMobile: ${encodeURIComponent(phone)}%0AEmail: ${encodeURIComponent(v('email')||'Not provided')}%0APreferred centre: ${encodeURIComponent(v('centre'))}%0ACourse: ${encodeURIComponent(v('course'))}%0AMessage: ${encodeURIComponent(v('message')||'Please share course details, fees and timings.')}`}
+function sendWhatsApp(){const m=messageText();if(m)window.open('https://wa.me/919897477725?text='+m,'_blank','noopener')}
+function sendEmail(){const m=messageText();if(m){const body=m.replaceAll('%0A','%0D%0A');window.location.href='mailto:dcicourses@gmail.com?subject=Admission%20and%20Course%20Enquiry&body='+body}}
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeModal()});
+
+// Scroll-linked 3D student journey: transforms update only while this section is in view.
+(function(){
+ const section=document.querySelector('.journey'), student=document.getElementById('student3d'), laptop=document.getElementById('laptop3d'), world=document.getElementById('journeyWorld');
+ if(!section||!student||!laptop||!world)return;
+ let ticking=false;
+ function update(){
+  const rect=section.getBoundingClientRect(), travel=Math.max(1,section.offsetHeight-innerHeight);
+  const progress=Math.min(1,Math.max(0,-rect.top/travel));
+  const mobile=innerWidth<=800;
+  const y=5+progress*(mobile?42:43);
+  student.style.top=y+'%';
+  student.style.transform='translateX(-50%) rotateY('+(progress*24-10)+'deg) rotateZ('+(Math.sin(progress*Math.PI*2)*3)+'deg) scale('+(mobile?.82:1)+')';
+  laptop.style.top=(52-progress*19)+'%';
+  laptop.style.transform='translate(-50%,-50%) rotateX('+(17+progress*13)+'deg) rotateY('+(-24+progress*48)+'deg) scale('+(1-progress*.12)+')';
+  world.style.setProperty('--scroll-progress',progress.toFixed(3));
+  ticking=false;
+ }
+ function onScroll(){if(!ticking){requestAnimationFrame(update);ticking=true}}
+ window.addEventListener('scroll',onScroll,{passive:true});window.addEventListener('resize',onScroll);update();
+})();
+
+</script>
+</body></html>
